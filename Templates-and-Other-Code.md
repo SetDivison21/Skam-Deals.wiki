@@ -4,6 +4,7 @@ I used the built in bootstrap template that was available in Adobe Dreamweaver. 
 
 
 [1]W3Schools, “W3Schools Online Web Tutorials,” W3schools.com. https://www.w3schools.com/
+
 [2]“CSS Examples,” www.w3schools.com. https://www.w3schools.com/css/css_examples.asp
 ‌
 ‌
